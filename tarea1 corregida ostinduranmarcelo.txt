@@ -2,7 +2,7 @@
 Tarea1
 
 1. Cómo podemos concatenar un número a un string? (.5 punto)
-### Esta pregunta quedó sin responder. ¿Qué pasa si intentas unir directamente un número con un texto? ¿Qué podrías hacer con el número antes de concatenarlo?
+### Esta pregunta quedó sin responder. ¿Qué pasa si intentas unir directamente un número con un texto? ¿Qué podrías hacer con el número antes de conatenarlo?
 
 lo más recomendable es usar interpolación de cadenas (f-strings o template literals) o convertir el número a texto explícitamente antes de unirlo.
 
