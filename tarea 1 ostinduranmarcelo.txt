@@ -1,0 +1,100 @@
+###Problemas a corregir: ej. 3c: el código no corre por la sangría; ej. 3c: no se llega a "hOlA" partiendo de "HoLa"
+Tarea1
+
+1. Cómo podemos concatenar un número a un string? (.5 punto)
+
+lo más recomendable es usar interpolación de cadenas (f-strings o template literals) o convertir el número a texto explícitamente antes de unirlo.
+
+¿Qué pasa si intentas unir directamente un número con un texto?
+ocurre un error o se congela el código 
+### Nota: ¿de verdad se congela? Prueba "hola" + 5 y lee el mensaje: ¿qué tipo de error aparece?
+
+¿Qué podrías hacer con el número antes de concatenarlo?
+ convertir el número a texto explícitamente antes de unirlo.
+
+
+2. De qué tipo son las variables justifica la respuesta (1.5 puntos)
+
+a = "1" (string)
+b = 1.0 (float)
+c = 1.5 + True (float)
+d = 1.5 + 2.5 (float)
+e = 1 + True (int)
+f = False + True (int)
+g = True * 0 (int)
+
+
+3. Manipulando la variable palabra (concatenando y con los métodos de strings), convertirla (2 puntos)
+
+a. cambiar algunas letras por números
+
+palabra='hola'
+palabra_convertir=palabra.replace("a","4")
+palabra_convertir=palabra_convertir.capitalize()
+print(palabra_convertir)
+
+
+Hol4
+### Nota: el enunciado pide llegar a "Ho14" y tu resultado es "h3la"; ¿qué letras tendrías que cambiar (y cuál poner en mayúscula) para obtenerlo?
+
+b. remover espacios
+sin_espacios_totales='  hola'
+sin_espacios=sin_espacios_totales.replace(" ","")
+print(sin_espacios)
+
+palabra = "  hola"
+en "hola"
+
+c. cambiar mayúsculas y minúsculas
+palabra.upper()
+### ej. 3c: así como está no corre (IndentationError: unexpected indent); revisa el espacio al inicio de esta línea
+palabra.lower()
+print(palabra.upper())
+print(palabra.lower())
+
+HOLA
+hola
+### ej. 3c: el enunciado pide partir de "HoLa" y obtener "hOlA"; ejecuta tu código: ¿alguna de tus salidas da eso? ¿Qué método invierte cada letra?
+
+palabra='HoLa'
+palabra.swapcase()
+print(palabra.swapcase())
+
+hOlA
+
+d. poner la primera en mayúscula
+
+palabra.capitalize()
+print(palabra.capitalize())
+
+Hola
+
+
+
+4. Explica qué hacen los métodos y da un ejemplo: (2 puntos)
+
+a. count(). Cuenta cuántas veces aparece un subtexto en la cadena
+
+b. find(). Busca un subtexto y devuelve el índice, de su primera aparición, si no lo encuentra devuelve -1.
+
+c. isdigit(). Devuelve true si todos los números de la cadena con enteros, de lo contrario devuelve false
+
+d. replace(). Remplaza un texto por otro dentro de la cadena
+
+
+5. Qué problema tiene declarar estas variables? (1.5 puntos)
+
+oración larga = 'hola mundo'
+Tiene un error de sintaxis. Python no permite espacios en los nombres de las variables. Debería usarse un guion bajo
+
+palabra = 'hola' 'mundo'
+No genera un error de código, pero tiene un problema lógico. Python concatena automáticamente los strings adyacentes, por lo que la variable
+guardará 'holamundo' todo junto, perdiendo el espacio que probablemente se deseaba entre las palabras.
+
+
+6. Investigar "fstring": qué son, cómo se usan y un ejemplo. (2.5 puntos)
+
+Las f-strings (cadenas de formato literales) son una forma moderna, legible y eficiente de incrustar expresiones y variables dentro de cadenas de
+texto en Python
+Se antepone una letra f o F antes de abrir las comillas del string, y se colocan las variables o expresiones directamente dentro de llaves {}.
+
