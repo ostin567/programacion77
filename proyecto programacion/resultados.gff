@@ -1,0 +1,10 @@
+##gff-version 3
+chr1	proteinas_pequenas	CDS	201	230	.	+	0	ID=proteina_1;Name=proteina_1;frame=3
+chr1	proteinas_pequenas	CDS	271	360	.	+	0	ID=proteina_2;Name=proteina_2;frame=1
+chr1	proteinas_pequenas	CDS	601	633	.	+	0	ID=proteina_3;Name=proteina_3;frame=1
+chr1	proteinas_pequenas	CDS	858	893	.	+	0	ID=proteina_4;Name=proteina_4;frame=3
+chr1	proteinas_pequenas	CDS	977	1009	.	+	0	ID=proteina_5;Name=proteina_5;frame=2
+chr1	proteinas_pequenas	CDS	1079	1111	.	+	0	ID=proteina_6;Name=proteina_6;frame=2
+chr1	proteinas_pequenas	CDS	1152	1187	.	+	0	ID=proteina_7;Name=proteina_7;frame=3
+chr1	proteinas_pequenas	CDS	1158	1187	.	+	0	ID=proteina_8;Name=proteina_8;frame=3
+chr1	proteinas_pequenas	CDS	1414	1446	.	-	0	ID=proteina_9;Name=proteina_9;frame=-1
